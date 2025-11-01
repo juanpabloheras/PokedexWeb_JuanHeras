@@ -1,0 +1,77 @@
+/* Moviles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #c62828, #b71c1c);
+    color: #fff;
+    margin: 0;
+    padding: 10px;
+}
+
+.container {
+    background: #e53935;
+    border: 4px solid #8e0000;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    padding: 15px;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 1.6em;
+    text-align: center;
+    color: #ffeb3b;
+    text-shadow: 1px 1px 0 #880e4f;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input[type="text"], input[type="number"] {
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+    background: #fce4ec;
+    font-size: 1em;
+}
+
+input[type="submit"] {
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 1em;
+}
+
+a{
+    width: 50px;
+    background-color: yellow;
+    text-decoration: none;
+}
+
+
+/* Desktop */
+@media (min-width: 600px) {
+    .container {
+        max-width: 600px;
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    input[type="submit"] {
+        font-size: 1.1em;
+    }
+
+    table {
+        font-size: 1em;
+        margin:0 auto;
+    }
+}
